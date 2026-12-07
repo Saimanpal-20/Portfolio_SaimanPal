@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradLoan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F8FF"/>
+      <stop offset="100%" stop-color="#EAF2FF"/>
+    </linearGradient>
+    <linearGradient id="sliderTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="barGradRisk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" fill="url(#bgGradLoan)"/>
+
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="600" height="46" fill="#FFFFFF"/>
+  <line x1="0" y1="46" x2="600" y2="46" stroke="#DCE6F5" stroke-width="1"/>
+  
+  <!-- Window Controls -->
+  <circle cx="24" cy="23" r="5" fill="#2563EB"/>
+  <circle cx="40" cy="23" r="5" fill="#60A5FA"/>
+  <circle cx="56" cy="23" r="5" fill="#DCE6F5"/>
+
+  <!-- Title Badge -->
+  <text x="80" y="27" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">LoanCraft • Synthetic Loan &amp; Credit Risk Streamlit App</text>
+  <rect x="454" y="13" width="108" height="20" rx="10" fill="#EAF2FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="508" y="27" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" text-anchor="middle">STREAMLIT APP</text>
+
+  <!-- Left Sidebar: Streamlit Interactive Controls -->
+  <rect x="20" y="56" width="168" height="268" rx="8" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="34" y="80" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">STREAMLIT SIDEBAR</text>
+  <line x1="34" y1="92" x2="174" y2="92" stroke="#DCE6F5" stroke-width="1"/>
+
+  <!-- Sidebar Control 1: Loan Amount Slider -->
+  <text x="34" y="112" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">Loan Amount ($)</text>
+  <text x="174" y="112" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" text-anchor="end">$25,000</text>
+  <line x1="34" y1="124" x2="174" y2="124" stroke="#DCE6F5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="124" x2="120" y2="124" stroke="url(#sliderTrackGrad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="120" cy="124" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+
+  <!-- Sidebar Control 2: Credit Score Slider -->
+  <text x="34" y="152" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">Credit Score</text>
+  <text x="174" y="152" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" text-anchor="end">720</text>
+  <line x1="34" y1="164" x2="174" y2="164" stroke="#DCE6F5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="164" x2="135" y2="164" stroke="url(#sliderTrackGrad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="135" cy="164" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+
+  <!-- Sidebar Control 3: DTI Ratio -->
+  <text x="34" y="192" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">DTI Ratio</text>
+  <text x="174" y="192" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" text-anchor="end">28%</text>
+  <line x1="34" y1="204" x2="174" y2="204" stroke="#DCE6F5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="204" x2="85" y2="204" stroke="url(#sliderTrackGrad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="85" cy="204" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+
+  <!-- Sidebar Button: Generate Synthetic Data -->
+  <rect x="34" y="235" width="140" height="30" rx="6" fill="#2563EB"/>
+  <text x="104" y="254" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Generate Data</text>
+  <text x="104" y="286" fill="#64748B" font-family="monospace" font-size="9" text-anchor="middle">st.slider() • st.button()</text>
+
+  <!-- Right Main Area: Streamlit Analytics Dashboard -->
+  <rect x="200" y="56" width="380" height="268" rx="8" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="1"/>
+  
+  <text x="216" y="80" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700">Credit Risk Evaluation &amp; Metrics</text>
+  <text x="216" y="96" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">Interactive synthetic dataset evaluated with dynamic risk thresholds</text>
+
+  <!-- Streamlit Metric 1: Synthetic Records -->
+  <rect x="216" y="110" width="110" height="54" rx="6" fill="#F5F8FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="226" y="127" fill="#475569" font-family="sans-serif" font-size="9">SYNTHETIC LOANS</text>
+  <text x="226" y="150" fill="#111827" font-family="sans-serif" font-size="15" font-weight="700">10,000</text>
+  <text x="316" y="150" fill="#2563EB" font-family="sans-serif" font-size="9" font-weight="600" text-anchor="end">▲ Gen</text>
+
+  <!-- Streamlit Metric 2: Risk Classification -->
+  <rect x="334" y="110" width="118" height="54" rx="6" fill="#F5F8FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="344" y="127" fill="#475569" font-family="sans-serif" font-size="9">RISK CLASSIFICATION</text>
+  <text x="344" y="150" fill="#2563EB" font-family="sans-serif" font-size="12" font-weight="700">Low Risk (Tier A)</text>
+
+  <!-- Streamlit Metric 3: Approval Rate -->
+  <rect x="460" y="110" width="108" height="54" rx="6" fill="#F5F8FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="470" y="127" fill="#475569" font-family="sans-serif" font-size="9">APPROVAL RATE</text>
+  <text x="470" y="150" fill="#111827" font-family="sans-serif" font-size="15" font-weight="700">82.6%</text>
+
+  <!-- Chart: Risk Distribution by Credit Grade -->
+  <rect x="216" y="174" width="352" height="136" rx="6" fill="#F5F8FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="230" y="194" fill="#111827" font-family="sans-serif" font-size="10" font-weight="600">Synthetic Loan Approval Distribution by Credit Tier</text>
+
+  <!-- Chart Grid -->
+  <g stroke="#DCE6F5" stroke-width="0.9">
+    <line x1="230" y1="212" x2="550" y2="212"/>
+    <line x1="230" y1="242" x2="550" y2="242"/>
+    <line x1="230" y1="272" x2="550" y2="272"/>
+  </g>
+
+  <!-- Chart Bars -->
+  <g>
+    <!-- Tier A -->
+    <rect x="250" y="215" width="28" height="57" rx="3" fill="#111827"/>
+    <text x="264" y="286" fill="#475569" font-family="sans-serif" font-size="9" text-anchor="middle">Tier A</text>
+    <text x="264" y="210" fill="#111827" font-family="sans-serif" font-size="8" font-weight="600" text-anchor="middle">94%</text>
+
+    <!-- Tier B -->
+    <rect x="312" y="224" width="28" height="48" rx="3" fill="url(#barGradRisk)"/>
+    <text x="326" y="286" fill="#475569" font-family="sans-serif" font-size="9" text-anchor="middle">Tier B</text>
+    <text x="326" y="219" fill="#2563EB" font-family="sans-serif" font-size="8" font-weight="600" text-anchor="middle">86%</text>
+
+    <!-- Tier C -->
+    <rect x="374" y="235" width="28" height="37" rx="3" fill="url(#barGradRisk)"/>
+    <text x="388" y="286" fill="#475569" font-family="sans-serif" font-size="9" text-anchor="middle">Tier C</text>
+    <text x="388" y="230" fill="#2563EB" font-family="sans-serif" font-size="8" font-weight="600" text-anchor="middle">71%</text>
+
+    <!-- Tier D -->
+    <rect x="436" y="248" width="28" height="24" rx="3" fill="#60A5FA"/>
+    <text x="450" y="286" fill="#475569" font-family="sans-serif" font-size="9" text-anchor="middle">Tier D</text>
+    <text x="450" y="243" fill="#2563EB" font-family="sans-serif" font-size="8" font-weight="600" text-anchor="middle">48%</text>
+
+    <!-- Tier E (High Risk) -->
+    <rect x="498" y="260" width="28" height="12" rx="3" fill="#93C5FD"/>
+    <text x="512" y="286" fill="#2563EB" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle">High Risk</text>
+    <text x="512" y="255" fill="#2563EB" font-family="sans-serif" font-size="8" font-weight="600" text-anchor="middle">14%</text>
+  </g>
+</svg>

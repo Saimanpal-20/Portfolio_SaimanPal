@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradCli" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F8FF"/>
+      <stop offset="100%" stop-color="#EAF2FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" fill="url(#bgGradCli)"/>
+
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="600" height="46" fill="#FFFFFF"/>
+  <line x1="0" y1="46" x2="600" y2="46" stroke="#DCE6F5" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="23" r="5" fill="#2563EB"/>
+  <circle cx="40" cy="23" r="5" fill="#60A5FA"/>
+  <circle cx="56" cy="23" r="5" fill="#DCE6F5"/>
+
+  <!-- Title Badge -->
+  <text x="80" y="27" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">expense_tracker.py • Python CLI Mini Project</text>
+  <rect x="470" y="13" width="94" height="20" rx="10" fill="#EAF2FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="517" y="27" fill="#2563EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" text-anchor="middle">PYTHON CLI</text>
+
+  <!-- Main Terminal Card -->
+  <rect x="24" y="62" width="552" height="258" rx="10" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="1"/>
+
+  <!-- CLI Command Prompt Line -->
+  <rect x="24" y="62" width="552" height="34" rx="10" fill="#F5F8FF"/>
+  <rect x="24" y="84" width="552" height="12" fill="#F5F8FF"/>
+  <line x1="24" y1="96" x2="576" y2="96" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="40" y="83" fill="#2563EB" font-family="monospace" font-size="11" font-weight="700">$</text>
+  <text x="54" y="83" fill="#111827" font-family="monospace" font-size="11" font-weight="600">python expense_tracker.py</text>
+  <text x="560" y="83" fill="#475569" font-family="monospace" font-size="10" text-anchor="end">Interactive CLI</text>
+
+  <!-- Left CLI Menu Panel -->
+  <rect x="40" y="110" width="214" height="194" rx="8" fill="#F5F8FF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="54" y="132" fill="#111827" font-family="monospace" font-size="10.5" font-weight="700">=== EXPENSE MENU ===</text>
+  <line x1="54" y1="142" x2="240" y2="142" stroke="#DCE6F5" stroke-width="1"/>
+
+  <rect x="52" y="152" width="190" height="24" rx="5" fill="#2563EB"/>
+  <text x="62" y="168" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="600">[1] Add New Expense</text>
+
+  <text x="62" y="196" fill="#475569" font-family="monospace" font-size="10">[2] View All Expenses</text>
+  <text x="62" y="218" fill="#475569" font-family="monospace" font-size="10">[3] Update / Maintain</text>
+  <text x="62" y="240" fill="#475569" font-family="monospace" font-size="10">[4] Category Total</text>
+  <text x="62" y="262" fill="#475569" font-family="monospace" font-size="10">[5] Exit</text>
+
+  <text x="54" y="290" fill="#2563EB" font-family="monospace" font-size="9.5" font-weight="600">&gt; Enter choice: 1_</text>
+
+  <!-- Right CLI Output & Records Log -->
+  <rect x="268" y="110" width="292" height="194" rx="8" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="1"/>
+  <text x="284" y="132" fill="#111827" font-family="monospace" font-size="10.5" font-weight="700">Maintained Expense Log</text>
+  <line x1="284" y1="142" x2="544" y2="142" stroke="#DCE6F5" stroke-width="1"/>
+
+  <!-- Table Header -->
+  <text x="284" y="158" fill="#2563EB" font-family="monospace" font-size="9.5" font-weight="700">DATE       CATEGORY     AMOUNT</text>
+  <line x1="284" y1="164" x2="544" y2="164" stroke="#DCE6F5" stroke-width="0.8"/>
+
+  <!-- Table Rows -->
+  <text x="284" y="182" fill="#475569" font-family="monospace" font-size="9.5">07-Dec     Groceries</text>
+  <text x="544" y="182" fill="#111827" font-family="monospace" font-size="9.5" font-weight="600" text-anchor="end">Rs. 450</text>
+
+  <text x="284" y="204" fill="#475569" font-family="monospace" font-size="9.5">07-Dec     Transport</text>
+  <text x="544" y="204" fill="#111827" font-family="monospace" font-size="9.5" font-weight="600" text-anchor="end">Rs. 180</text>
+
+  <text x="284" y="226" fill="#475569" font-family="monospace" font-size="9.5">06-Dec     Utilities</text>
+  <text x="544" y="226" fill="#111827" font-family="monospace" font-size="9.5" font-weight="600" text-anchor="end">Rs. 920</text>
+
+  <text x="284" y="248" fill="#475569" font-family="monospace" font-size="9.5">05-Dec     Food &amp; Tea</text>
+  <text x="544" y="248" fill="#111827" font-family="monospace" font-size="9.5" font-weight="600" text-anchor="end">Rs. 240</text>
+
+  <!-- CLI Status Footer -->
+  <rect x="284" y="266" width="260" height="24" rx="5" fill="#EAF2FF" stroke="#DCE6F5" stroke-width="0.8"/>
+  <text x="414" y="282" fill="#2563EB" font-family="monospace" font-size="9.5" font-weight="700" text-anchor="middle">✓ Expense added &amp; saved | Total: Rs. 1,790</text>
+</svg>
