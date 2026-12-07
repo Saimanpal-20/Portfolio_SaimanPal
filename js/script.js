@@ -1,21 +1,3 @@
-/**
- * ============================================================================
- * SAIMAN PAL — PORTFOLIO JAVASCRIPT
- * ============================================================================
- * Clean, modern Vanilla JavaScript (ES6+).
- * No external libraries or frameworks required.
- * 
- * TABLE OF FUNCTIONS:
- * ----------------------------------------------------------------------------
- * 1. initMobileMenu()             -> Handles hamburger menu open/close on phones
- * 2. initSmoothNavigation()       -> Smooth scroll to sections with header offset
- * 3. initActiveSectionHighlight() -> Automatically highlights current menu link
- * 4. initBackToTop()              -> Shows & handles floating "Scroll to top" button
- * 5. initContactValidation()      -> Client-side contact form validation
- * 6. initCurrentYear()            -> Sets current year in the footer copyright
- * ============================================================================
- */
-
 // Run all functions once the HTML DOM is fully loaded and ready
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
@@ -26,10 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCurrentYear();
 });
 
-/**
- * ----------------------------------------------------------------------------
- * 1. MOBILE MENU FUNCTIONALITY
- * ----------------------------------------------------------------------------
+/**1. MOBILE MENU FUNCTIONALITY
  * Allows mobile visitors to tap the hamburger icon to toggle the menu open/closed.
  * Automatically closes when:
  * - A link is tapped
@@ -88,9 +67,7 @@ function initMobileMenu() {
 }
 
 /**
- * ----------------------------------------------------------------------------
  * 2. SMOOTH SECTION NAVIGATION
- * ----------------------------------------------------------------------------
  * Intercepts internal anchor clicks (e.g. href="#about") and smoothly scrolls
  * down while accounting for the fixed top navbar height (76px) so headers
  * don't get hidden behind the navbar.
@@ -126,10 +103,7 @@ function initSmoothNavigation() {
   });
 }
 
-/**
- * ----------------------------------------------------------------------------
- * 3. ACTIVE SECTION HIGHLIGHTING (IntersectionObserver)
- * ----------------------------------------------------------------------------
+/** 3. ACTIVE SECTION HIGHLIGHTING (IntersectionObserver)
  * As the user scrolls through the page, this automatically adds the active red
  * underline to the corresponding link in the top navbar.
  */
@@ -164,10 +138,7 @@ function initActiveSectionHighlight() {
   sections.forEach(section => observer.observe(section));
 }
 
-/**
- * ----------------------------------------------------------------------------
- * 4. FLOATING "BACK TO TOP" BUTTON
- * ----------------------------------------------------------------------------
+/** 4. FLOATING "BACK TO TOP" BUTTON
  * Appears in the bottom-right corner after the user scrolls down 320px.
  * Smoothly scrolls back to the very top when clicked.
  */
@@ -194,10 +165,7 @@ function initBackToTop() {
   });
 }
 
-/**
- * ----------------------------------------------------------------------------
- * 5. CONTACT FORM VALIDATION
- * ----------------------------------------------------------------------------
+/** 5. CONTACT FORM VALIDATION
  * Validates user input before submission:
  * - Name: Required (minimum 2 characters)
  * - Email: Required (valid email format pattern)
@@ -297,10 +265,7 @@ function initContactValidation() {
   });
 }
 
-/**
- * ----------------------------------------------------------------------------
- * 6. DYNAMIC CURRENT YEAR
- * ----------------------------------------------------------------------------
+/** 6. DYNAMIC CURRENT YEAR
  * Automatically updates the copyright year in the footer so you never have to
  * update it manually each new year.
  */
