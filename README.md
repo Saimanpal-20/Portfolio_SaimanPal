@@ -1,7 +1,8 @@
 # Saiman Pal — Data Engineer Portfolio
 
-> A personal portfolio website built to showcase Data Engineering skills, data modeling, database design, and real-world projects.
+> A modern, responsive personal portfolio website showcasing my technical skills, data engineering projects, certifications, and professional journey.
 
+    Built with HTML5, CSS3, and Vanilla JavaScript, featuring a clean and minimal design with a Soft White, Ice Blue, Royal Blue, and Deep Navy colour palette.
 ---
 
 ## Table of Contents
@@ -18,10 +19,21 @@
 
 ---
 
-## About the Project
+## About Me
 
-This is a fully responsive, single-page personal portfolio website for **Saiman Pal**, an aspiring Data Engineer. The website is tailored for Data Engineering internship opportunities, highlighting expertise in Python, SQL, database management (MySQL), data transformation, and Streamlit applications. Built with a clean, bright **Soft White, Ice Blue, Royal Blue & Deep Navy** color theme using semantic HTML5, CSS3, and Vanilla JavaScript.
+Hi, I'm Saiman Pal, an aspiring Data Engineer passionate about building practical data solutions and transforming raw data into meaningful insights.
+My interests include Python programming, SQL, database management, data processing, data transformation, and building data-driven applications.
+I enjoy developing hands-on projects, exploring new technologies, and continuously improving my technical skills to solve real-world data problems.
 
+---
+
+---
+
+## About this Portfolio
+
+    This is my personal portfolio website, developed to establish my professional online presence and showcase my journey towards Data Engineering.
+    The website highlights my technical skills, practical projects, certifications, and professional information through a clean, structured, and user-friendly         interface.
+    It is built using semantic HTML5, CSS3, and Vanilla JavaScript without relying on external frameworks or libraries.
 ---
 
 ## Features
@@ -52,25 +64,25 @@ No external libraries or frameworks used.
 
 ```
 Portfolio__/
-├── index.html                    # Main HTML file — all sections
-├── README.md                     # Project documentation
-├── .gitignore                    # Git ignore rules
+├── index.html                    
+├── README.md                     
+├── .gitignore                    
 │
 ├── css/
-│   └── style.css                 # All styles (tokens, layout, components, responsive)
+│   └── style.css                
 │
 ├── js/
-│   └── script.js                 # All JS (menu, scroll, validation, back-to-top)
+│   └── script.js                 
 │
 └── assets/
     ├── images/
-    │   ├── updated_img.png       # Hero profile photo
+    │   ├── updated_img.png       
     │   └── projects/
-    │       ├── project-01.svg    # Student Result Analysis preview
-    │       ├── project-02.svg    # LoanCraft Streamlit app preview
-    │       └── project-03.svg    # Personal Expense Tracker CLI preview
+    │       ├── project-01.svg   
+    │       ├── project-02.svg    
+    │       └── project-03.svg    
     └── resume/
-        └── saiman-R.pdf          # Downloadable resume (PDF)
+        └── saiman-R.pdf          
 ```
 
 ---
@@ -119,20 +131,6 @@ Portfolio__/
 | 7 | **Contact** | Contact form with name, email, message validation |
 | 8 | **Footer** | Minimal centered social links, copyright & Powered by Saiman Pal |
 
----
-
-## Getting Started
-
-No installation or build step required.
-
-**To preview the website locally:**
-
-1. Download or clone this repository.
-2. Open `index.html` in any modern web browser.
-
-```
-E:\Portfolio__\index.html
-```
 
 **Supported Browsers:** Chrome, Firefox, Edge, Safari (latest versions)
 
